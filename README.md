@@ -1,24 +1,15 @@
-<div align="center">
+# Hi, I'm Zakaria 👋
 
-# 👋 Hi there, I’m Zakaria!
+I'm passionate about technology, programming, cybersecurity, cloud computing, and digital privacy. I use GitHub to learn, explore ideas, and collaborate.
 
-## 👀 **Passionate about:**
-- Technology
-- Cybersecurity
-- Cloud Computing
-- Programming
-- Digital Privacy
+## Currently learning
 
-## 🌱 **Currently learning:**
-Advanced cybersecurity techniques
+I'm exploring advanced cybersecurity techniques and continuing to develop my skills.
 
-## 💞️ **Looking to collaborate on:**
-Projects in the area of cloud computing
+## Collaboration
 
+I'm interested in collaborating on cloud computing projects. Feel free to explore my repositories and connect.
 
+## My journey
 
-
-## ⚡ **Fun fact:**
-Embarked on a journey of exploration after losing my best project, leading me to platforms like GitHub for collaboration and skill enhancement.
-
-</div>
+After losing a project that mattered to me, I started exploring new ways to learn and collaborate. GitHub has become part of that journey.
